@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs / temp
+*.log
+/tmp/
+scratchpad/
+
+# Node (in case tooling is added later)
+node_modules/
+npm-debug.log*
+
+# Local exports / user output (not part of the app)
+*.wav
+*.mp3
+*.sqlite
